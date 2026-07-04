@@ -58,7 +58,8 @@ const Home = () => {
           </Link>
 
           <a
-          
+          href="/Divya's_Resume.pdf"
+            download={true}
             className="group relative px-8 py-3 w-fit rounded-full bg-transparent text-cyan-400 font-bold text-lg border-2 border-cyan-500 cursor-pointer hover:bg-cyan-500 hover:text-white duration-300"
           >
              Download CV
